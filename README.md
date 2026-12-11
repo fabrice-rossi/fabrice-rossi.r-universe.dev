@@ -3,7 +3,8 @@
 Using the fantastic [R-universe platform](https://r-universe.dev/) one can
 install easily my two packages from my [universe](https://fabrice-rossi.r-universe.dev/):
 
+- [blvim](https://fabrice-rossi.github.io/blvim/) also available
+  on the [CRAN](https://cloud.r-project.org/web/packages/blvim/index.html)
 - [mixvlmc](https://fabrice-rossi.github.io/mixvlmc/) also available
   on the [CRAN](https://cloud.r-project.org/web/packages/mixvlmc/index.html)
-- [blvim](https://fabrice-rossi.github.io/blvim/)
 
