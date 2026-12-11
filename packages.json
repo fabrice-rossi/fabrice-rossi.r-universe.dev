@@ -6,5 +6,9 @@
     {
         "package": "blvim",
         "url": "https://github.com/fabrice-rossi/blvim"
+    },
+    {
+        "package": "yasomi",
+        "url": "https://github.com/fabrice-rossi/yasomi"
     }
 ]
