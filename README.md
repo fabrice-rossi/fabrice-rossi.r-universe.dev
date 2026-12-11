@@ -8,3 +8,7 @@ install easily my three packages from my [universe](https://fabrice-rossi.r-univ
 - [mixvlmc](https://fabrice-rossi.github.io/mixvlmc/) also available
   on the [CRAN](https://cloud.r-project.org/web/packages/mixvlmc/index.html)
 - [yasomi](https://fabrice-rossi.github.io/yasomi/)
+
+R-universe proposes the development versions of my packages. You can
+check my [developer diary](https://fabrice-rossi.github.io/) to know
+more about the progress of the packages. 
