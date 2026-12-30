@@ -11,4 +11,8 @@
         "package": "yasomi",
         "url": "https://github.com/fabrice-rossi/yasomi"
     }
+    {
+        "package": "aetherworks",
+        "url": "https://github.com/fabrice-rossi/aetherworks"
+    }
 ]
